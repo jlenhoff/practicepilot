@@ -3,7 +3,7 @@
 ## What this repo is
 - This is a PUBLIC repo. Its main job is to be the public image host for the HHT Social Content Engine (see below). It also holds the static Practice Pilot pages deployed to Vercel.
 - Being public is deliberate. Do not make it private (see "Live dependencies" for why and what would have to happen first).
-- This is NOT Practice Arc. Practice Arc (formerly PracticeCompass) lives in `jlenhoff/practice-compass-v2`, which is private and stays private. Never copy Practice Arc code, config or docs into this repo.
+- This is NOT Practice Arc. Practice Arc (formerly PracticeCompass) lives in `privatepraxis/practice-arc`, which is private and stays private. Never copy Practice Arc code, config or docs into this repo.
 
 ## Never put secrets or anything sensitive here
 - Anyone on the internet can read every file and every past commit in this repo. Deleting a file later does not remove it from history.
