@@ -1,7 +1,8 @@
 # CLAUDE.md: practicepilot
 
 ## What this repo is
-- This is a PUBLIC repo. Its main job is to be the public image host for the HHT Social Content Engine (see below). It also holds the static Practice Pilot pages deployed to Vercel.
+- This is a PUBLIC repo. Its main job is to be the public image host for the HHT Social Content Engine (see below). Practice Pilot is no longer a brand: on practicepilot.app only `flyers/`, `generated-images/` and the root PNG and JPG files are served, and every other path redirects (308) to https://privatepraxis.co (see `vercel.json`).
+- `.vercelignore` is an allowlist. The old pages in `documents/`, `forms/`, `scripts/`, `specs/`, `index.html` and `privacy-policy.html` stay in the repo but are not deployed. A new root image needs a line in both `.vercelignore` and the `vercel.json` redirect rule before it will be served.
 - Being public is deliberate. Do not make it private (see "Live dependencies" for why and what would have to happen first).
 - This is NOT Practice Arc. Practice Arc (formerly PracticeCompass) lives in `privatepraxis/practice-arc`, which is private and stays private. Never copy Practice Arc code, config or docs into this repo.
 
