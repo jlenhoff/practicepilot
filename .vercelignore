@@ -1,0 +1,9 @@
+# Deploy only the images (and the redirect rules). Everything else stays in
+# the repo but is not published on practicepilot.app.
+/*
+!/vercel.json
+!/flyers
+!/generated-images
+!/joe.jpg
+!/hht-post-card-portrait.png
+!/hht-post-card-square.png
